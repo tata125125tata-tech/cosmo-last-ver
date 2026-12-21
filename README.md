@@ -2,15 +2,15 @@
 
 Native Android application (`v1.0.1v`, versionCode `2`) for **Itch.io Store** (`https://itch.io/games/platform-android/tag-adult`) and **Cosmo Game Store** (`https://cosmo-game-store-adult.pages.dev/`, switchable from the top-bar menu), with native downloads for all HTTPS file types, an **Image** (Xvcomic) comic catalog and reader tab, and a Material 3 Settings screen.
 
-Repository: `tata125125tata-tech/cosmo-se-2`
+Repository: `tata125125tata-tech/cosmo-last-ver`
 
 ## Direct Debug APK Download
 
 Once the GitHub Actions workflow runs on `main`/`master`, a `v*` tag, or via **Run workflow**, the latest debug APK is available directly at:
 
-- **Latest Direct APK:** `https://github.com/tata125125tata-tech/cosmo-se-2/releases/latest/download/cosmo-game-store-debug.apk`
-- **SHA-256 Checksum:** `https://github.com/tata125125tata-tech/cosmo-se-2/releases/latest/download/cosmo-game-store-debug.apk.sha256`
-- **All Releases:** `https://github.com/tata125125tata-tech/cosmo-se-2/releases`
+- **Latest Direct APK:** `https://github.com/tata125125tata-tech/cosmo-last-ver/releases/latest/download/cosmo-game-store-debug.apk`
+- **SHA-256 Checksum:** `https://github.com/tata125125tata-tech/cosmo-last-ver/releases/latest/download/cosmo-game-store-debug.apk.sha256`
+- **All Releases:** `https://github.com/tata125125tata-tech/cosmo-last-ver/releases`
 
 ## Automated GitHub Actions Workflow
 
