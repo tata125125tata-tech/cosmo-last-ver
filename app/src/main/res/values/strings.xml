@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COSMO GAME STORE</string>
+    <string name="store_url">https://itch.io/games/platform-android/tag-adult</string>
+    <string name="cosmo_store_url">https://cosmo-game-store-adult.pages.dev/</string>
+    <string name="store_name_itch">Itch.io Store</string>
+    <string name="store_name_cosmo">COSMO GAME STORE</string>
+    <string name="store_menu_itch">Itch.io Store (Main)</string>
+    <string name="store_menu_cosmo">Cosmo Game Store</string>
+    <string name="store_menu_reload">Reload Page</string>
+    <string name="cd_store_menu">Switch store menu</string>
+    <string name="store_switched_toast">Switched to %1$s</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_store">Store</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_images">Image</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_https_secure">Secure HTTPS connection</string>
+    <string name="cd_nav_back">Navigate back</string>
+    <string name="cd_nav_forward">Navigate forward</string>
+    <string name="cd_reload_page">Reload page</string>
+    <string name="cd_open_external">Open in external browser</string>
+    <string name="cd_game_icon">Game icon</string>
+    <string name="cd_network_error">Network connection error</string>
+    <string name="cd_empty_downloads">No downloads yet</string>
+    <string name="cd_official_logo">COSMO GAME STORE logo</string>
+
+    <!-- WebView & Browser -->
+    <string name="browser_title">Browser</string>
+    <string name="error_network_title">Unable to load page</string>
+    <string name="error_network_message">Check your internet connection and verify that the site is reachable.</string>
+    <string name="error_network_message_format">Check your internet connection and verify that %1$s is reachable.</string>
+    <string name="action_retry">Retry</string>
+    <string name="external_link_title">External Link</string>
+    <string name="external_link_message">Open external site:\n\n%1$s</string>
+    <string name="action_open_in_browser">Open in Browser</string>
+    <string name="action_open_external">External Browser</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="blocked_insecure_url">Blocked non-HTTPS or unsupported link for security.</string>
+
+    <!-- Floating & Full-Screen Native Ad Browser -->
+    <string name="ad_browser_title">Sponsored Link</string>
+    <string name="ad_fullscreen_label">Sponsored</string>
+    <string name="ad_close_countdown">Close (%1$ds)</string>
+    <string name="ad_close_ready">Close</string>
+    <string name="ad_error_message">Unable to load sponsored content right now. You can retry or close once the countdown finishes.</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_summary_format">%1$d active • %2$d completed • %3$s</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_failed">Failed</string>
+    <string name="action_clear_completed">Clear Done</string>
+    <string name="empty_downloads_title">No downloads yet</string>
+    <string name="empty_downloads_subtitle">Tap any APK, XAPK, or OBB download link in the Store to download natively.</string>
+    <string name="action_browse_store">Open Store</string>
+
+    <string name="status_pending">Queued</string>
+    <string name="status_running">Downloading</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_installing">Installing…</string>
+    <string name="status_ready_install">Ready to Install</string>
+    <string name="status_completed_file">Completed</string>
+    <string name="status_missing_file">File Missing</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="size_unknown">Calculating size…</string>
+    <string name="size_progress_format">%1$s / %2$s</string>
+    <string name="size_downloaded_only">%1$s downloaded</string>
+    <string name="percent_format">%1$d%%</string>
+
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_install">Install</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_remove">Remove</string>
+
+    <!-- Download Intercept & Hosting Page Handling -->
+    <string name="download_started_toast">Downloading %1$s</string>
+    <string name="download_open_manager">Downloads</string>
+    <string name="download_checking_link">Inspecting download link…</string>
+    <string name="download_wifi_blocked">Waiting for Wi-Fi (Wi-Fi only mode is enabled in Settings).</string>
+    <string name="download_no_network">No internet connection available.</string>
+    <string name="hosting_page_title">Download Page Detected</string>
+    <string name="hosting_page_message">This link points to a web page rather than a direct APK/XAPK file:\n\n%1$s\n\nOpen it in the Browser tab to locate the direct download link.</string>
+    <string name="unsupported_download_title">Unsupported Download Link</string>
+    <string name="unsupported_download_message">Unable to start download: %1$s</string>
+    <string name="delete_download_title">Delete Download</string>
+    <string name="delete_download_message">Remove %1$s from download history and delete the local file if present?</string>
+
+    <!-- APK / XAPK / OBB Installation -->
+    <string name="install_permission_title">Allow App Installs</string>
+    <string name="install_permission_message">Android requires "Install unknown apps" permission for COSMO GAME STORE to launch the system installer. Tap Continue to open settings.</string>
+    <string name="action_continue">Continue</string>
+    <string name="install_invalid_apk">Cannot install: file is missing, corrupted, or not a valid Android package.</string>
+    <string name="install_launch_error">Unable to launch system installer: %1$s</string>
+    <string name="install_xapk_preparing">Extracting and validating XAPK package…</string>
+    <string name="install_xapk_success">Package installer completed.</string>
+    <string name="install_xapk_obb_restricted">This XAPK contains OBB expansion data for %1$s.\n\nAndroid %2$s restricts direct access to Android/obb/. Grant folder access via Android storage picker or extract OBB manually if your device blocks Android/obb access.</string>
+    <string name="install_xapk_obb_redmi_note">On Redmi / Xiaomi (MIUI / HyperOS) devices, the system Files picker may restrict selecting Android/obb directly. If the picker blocks selection, tap "Install APK Only" or copy the OBB folder manually with Xiaomi File Manager.</string>
+    <string name="install_saf_picker_unavailable">Your device storage picker is unavailable or restricted for Android/obb. You can tap "Install APK Only" to install the game APK.</string>
+    <string name="install_miui_optimization_hint">On Redmi / Xiaomi (MIUI / HyperOS), if multi-APK split installation is blocked, check "Install unknown apps" in MIUI Security settings or temporarily disable MIUI Optimization in Developer Options.</string>
+    <string name="action_select_obb_folder">Select OBB Folder</string>
+    <string name="action_install_apk_only">Install APK Only</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Download Progress</string>
+    <string name="notif_channel_desc">Real-time download progress and completion notifications</string>
+    <string name="notif_new_games_channel_name">New Game Releases</string>
+    <string name="notif_new_games_channel_desc">Alerts when new games are uploaded to COSMO GAME STORE</string>
+    <string name="notif_downloading_title">%1$s</string>
+    <string name="notif_downloading_text">%1$d%% • %2$s</string>
+    <string name="notif_paused_text">Paused at %1$d%% • %2$s</string>
+    <string name="notif_completed_title">Download complete</string>
+    <string name="notif_completed_text">%1$s is ready to install.</string>
+    <string name="notif_failed_title">Download failed</string>
+    <string name="notif_failed_text">%1$s did not finish. Tap to retry.</string>
+    <string name="deep_link_invalid_game_id">Game link could not be matched; showing Store home.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_version_format">v%1$s (%2$d)</string>
+    <string name="settings_package_format">ID: %1$s</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_desc">Choose light, dark, or match your device theme</string>
+    <string name="theme_follow_system">Follow System</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_seg_system">System</string>
+    <string name="theme_seg_light">Light</string>
+    <string name="theme_seg_dark">Dark</string>
+
+    <string name="settings_badge_allowed">Allowed</string>
+    <string name="settings_badge_denied">Denied</string>
+    <string name="settings_badge_required">Required</string>
+
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_new_game_notif_title">New Game Notifications</string>
+    <string name="settings_new_game_notif_desc">Receive push alerts when a new game is uploaded to the store</string>
+    <string name="settings_new_game_status_disabled">Disabled in app settings</string>
+    <string name="settings_new_game_status_permission_needed">Notification permission denied — tap Permission Status below to enable</string>
+    <string name="settings_new_game_status_firebase_missing">Firebase not configured yet (add app/google-services.json)</string>
+    <string name="settings_new_game_status_initializing">Initializing Firebase Cloud Messaging registration…</string>
+    <string name="settings_new_game_status_awaiting_backend">FCM token ready; awaiting backend registration endpoint</string>
+    <string name="settings_new_game_status_registered">Subscribed for new game push notifications</string>
+    <string name="settings_new_game_status_sync_retry">Token saved locally; backend sync will retry automatically</string>
+    <string name="settings_system_notif_title">System Notification Settings</string>
+    <string name="settings_system_notif_desc">Manage Android channels, sound, and banners</string>
+
+    <string name="settings_section_downloads">Downloads</string>
+    <string name="settings_download_location_title">Download Location</string>
+    <string name="settings_wifi_only_title">Wi-Fi Only Downloads</string>
+    <string name="settings_wifi_only_desc">Hold downloads when only mobile data is available</string>
+    <string name="settings_mobile_data_title">Allow Mobile Data</string>
+    <string name="settings_mobile_data_desc">Permit file downloads over cellular connections</string>
+    <string name="settings_resumable_engine_title">Resumable HTTP Engine</string>
+    <string name="settings_resumable_engine_desc">Pause and resume supported servers with byte ranges</string>
+    <string name="settings_notifications_title">Notification Permission</string>
+    <string name="settings_notifications_desc">Download progress and new game alerts</string>
+    <string name="settings_notifications_granted">Allowed — Downloads and new game alerts permitted</string>
+    <string name="settings_notifications_missing">Denied — Tap to allow notifications or open Android settings</string>
+    <string name="settings_open_downloads_title">Manage Downloads</string>
+    <string name="settings_open_downloads_desc">Active transfers, history, and saved packages</string>
+    <string name="settings_clear_cache_title">Clear WebView Cache</string>
+    <string name="settings_clear_cache_desc">Free cached web files while keeping logins and history</string>
+    <string name="settings_cache_cleared">WebView cache cleared.</string>
+
+    <string name="settings_section_installation">Installation</string>
+    <string name="settings_install_perm_title">Unknown App Installation</string>
+    <string name="settings_install_perm_desc">Launch the system installer for APK and XAPK files</string>
+    <string name="settings_install_perm_granted">Allowed — Ready to launch system APK/XAPK installer</string>
+    <string name="settings_install_perm_missing">Not allowed — Tap to open Android installation settings</string>
+    <string name="settings_xapk_support_title">XAPK &amp; Split APK Support</string>
+    <string name="settings_xapk_support_desc">Multi-APK PackageInstaller sessions with path validation</string>
+    <string name="settings_obb_support_title">OBB Storage Access</string>
+    <string name="settings_open_install_settings_title">Open Android Installation Settings</string>
+
+    <string name="settings_section_device">Device Info</string>
+    <string name="settings_device_android">Android</string>
+    <string name="settings_device_model">Model</string>
+    <string name="settings_device_abi">CPU ABI</string>
+    <string name="settings_device_storage">Free Storage</string>
+    <string name="settings_app_version">Application Version</string>
+
+    <string name="settings_section_application">About &amp; Legal</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_body">COSMO GAME STORE loads the official Cosmo Game Store web interface inside Android WebView and provides native background downloading, Room offline history, and FileProvider/PackageInstaller APK &amp; XAPK installation.</string>
+    <string name="settings_licenses_title">Open Source Licenses</string>
+    <string name="settings_licenses_body">Built with AndroidX (AppCompat, Material Components, ConstraintLayout, RecyclerView, SwipeRefreshLayout, WebKit, Room, WorkManager, Core SplashScreen), Kotlin Coroutines, Firebase Messaging, and Coil (Apache License 2.0).</string>
+    <string name="settings_privacy_title">Privacy Policy</string>
+    <string name="settings_privacy_body">COSMO GAME STORE stores download metadata and preferences locally on your device using Room Database and SharedPreferences. Web pages and downloads are fetched directly over HTTPS from the store and its download hosts without third-party analytics SDKs.</string>
+
+    <!-- Cosmo Videos & Video Downloads -->
+    <string name="videos_title">Cosmo Videos</string>
+    <string name="videos_search_hint">Search video titles…</string>
+    <string name="videos_sort_recent">Recent</string>
+    <string name="videos_sort_popular">Popular</string>
+    <string name="videos_category_all">All</string>
+    <string name="videos_empty_title">No videos available</string>
+    <string name="videos_empty_subtitle">Try another title search or pull down to refresh.</string>
+    <string name="videos_error_title">Unable to load videos</string>
+    <string name="videos_error_message">Check your internet connection and tap Retry to reload videos.</string>
+    <string name="videos_loading_more">Loading more videos…</string>
+    <string name="videos_age_verify_badge">Age Verify</string>
+    <string name="videos_age_notice_title">Age Verification (18+)</string>
+    <string name="videos_age_notice_message">\"%1$s\" is marked as 18+ age-restricted content.\n\nPlease confirm you are 18 or older to continue. Users under 18 cannot watch or download this video.</string>
+    <string name="videos_age_notice_message_untitled">This video is marked as 18+ age-restricted content.\n\nPlease confirm you are 18 or older to continue. Users under 18 cannot watch or download this video.</string>
+    <string name="videos_age_confirm_18_plus">I\'m 18+ (Confirm)</string>
+    <string name="videos_age_under_18">I\'m Under 18 (Go Back)</string>
+    <string name="videos_age_underage_blocked">Restricted content: playback and downloads are disabled for users under 18.</string>
+    <string name="videos_age_restored_banner">18+ verified • Confirmation remembered on this device</string>
+    <string name="videos_age_underage_banner">Under-18 mode active • Restricted playback &amp; downloads blocked</string>
+    <string name="videos_age_dialog_restored_note">You only need to confirm 18+ once on this device.</string>
+    <string name="action_go_back">Go Back</string>
+    <string name="videos_views_format">%1$s views</string>
+    <string name="videos_likes_format">%1$s</string>
+    <string name="videos_related_title">Recommended Videos</string>
+    <string name="videos_no_description">No description provided for this video.</string>
+    <string name="videos_download_action">Download</string>
+    <string name="videos_download_checking">Checking downloadable media URL…</string>
+    <string name="videos_download_unavailable">Download Unavailable</string>
+    <string name="videos_download_unavailable_reason">Direct download is unavailable or not authorized for this video.</string>
+    <string name="videos_download_started">Downloading %1$s</string>
+    <string name="videos_download_saved_gallery">Saved to %1$s</string>
+    <string name="videos_download_html_blocked">Server returned a web page instead of a downloadable video file.</string>
+    <string name="videos_player_speed">Speed</string>
+    <string name="videos_player_speed_value">%1$sx</string>
+    <string name="videos_player_error">Unable to play this video right now.</string>
+    <string name="videos_cd_thumbnail">Video thumbnail</string>
+    <string name="videos_cd_fullscreen">Toggle fullscreen</string>
+    <string name="videos_cd_like">Like video</string>
+    <string name="videos_cd_speed">Playback speed</string>
+    <string name="videos_cd_clear_search">Clear search</string>
+
+    <string name="downloads_tab_apps">Apps &amp; APK</string>
+    <string name="downloads_tab_videos">Videos</string>
+    <string name="video_downloads_summary_format">%1$d active • %2$d completed • %3$s</string>
+    <string name="video_downloads_empty_title">No video downloads yet</string>
+    <string name="video_downloads_empty_subtitle">Tap Download on any downloadable video in Cosmo Videos to save it here.</string>
+    <string name="action_play_video">Open Video</string>
+    <string name="video_open_error">No compatible video player app was found on this device.</string>
+    <string name="video_notif_channel_name">Video Downloads</string>
+    <string name="video_notif_channel_desc">Download completion alerts for Cosmo Videos</string>
+    <string name="video_notif_completed_text">%1$s video download finished.</string>
+    <string name="video_notif_saved_gallery_text">Saved to %1$s</string>
+    <string name="video_notif_failed_text">%1$s video download failed.</string>
+
+    <!-- Remote Version Control / Version Closed UI -->
+    <string name="version_closed_badge">Version Notice</string>
+    <string name="version_closed_title">This Version Is Closed</string>
+    <string name="version_closed_message">This version of COSMO GAME STORE is no longer active. Please download the latest version to continue.</string>
+    <string name="version_closed_installed_label">Installed Version</string>
+    <string name="version_closed_latest_label">Latest Version</string>
+    <string name="version_closed_latest_unknown">Unavailable</string>
+    <string name="version_closed_download_button">Last Version Download</string>
+    <string name="version_closed_download_unavailable">Download link is not configured yet. Please check back soon.</string>
+    <string name="version_closed_download_open_error">Unable to open the download link on this device.</string>
+
+    <!-- Image Tab / Xvcomic Comic Catalog & Reader -->
+    <string name="images_title">Image</string>
+    <string name="images_subtitle_count">%1$d comics</string>
+    <string name="comics_search_hint">Search title or tag…</string>
+    <string name="comics_cd_refresh">Refresh comics</string>
+    <string name="comics_cd_clear_search">Clear search</string>
+    <string name="comics_cd_cover">Comic cover</string>
+    <string name="comics_cd_page">Comic page %1$d</string>
+    <string name="comics_cd_chapters">Choose chapter</string>
+    <string name="comics_empty_title">No comics found</string>
+    <string name="comics_empty_subtitle">Try another title or tag, or refresh to reload the catalog.</string>
+    <string name="comics_error_title">Unable to load comics</string>
+    <string name="comics_error_message">Check your internet connection and tap Retry to reload the catalog.</string>
+    <string name="comics_chapters_badge_singular">%1$d Ch</string>
+    <string name="comics_chapters_badge_plural">%1$d Ch</string>
+    <string name="comics_chapters_count_format">%1$d chapters • %2$d pages</string>
+    <string name="comics_no_tags">No tags</string>
+    <string name="comics_no_chapters_title">No chapters available</string>
+    <string name="comics_no_chapters_message">This comic does not contain any readable pages yet.</string>
+    <string name="comics_reader_chapter_indicator">Ch %1$d / %2$d</string>
+    <string name="comics_reader_chapter_pages">%1$s • %2$d pages</string>
+    <string name="comics_reader_prev">Previous</string>
+    <string name="comics_reader_next">Next</string>
+    <string name="comics_reader_pick_chapter">Select Chapter</string>
+    <string name="comics_reader_zoom_hint">Pinch or double-tap to zoom</string>
+    <string name="comics_reader_page_error">Page %1$d failed to load</string>
+    <string name="comics_reader_tap_retry">Tap to retry</string>
+    <string name="comics_reader_end_of_chapter">End of %1$s</string>
+    <string name="comics_reader_loading_more">Loading more comics…</string>
+    <string name="comics_reader_chapter_item">%1$s (%2$d pages)</string>
+    <string name="comics_reader_no_comic">Unable to open this comic.</string>
+</resources>
