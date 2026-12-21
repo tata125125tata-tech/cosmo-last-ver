@@ -33,28 +33,46 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '21'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Accept Android SDK licenses
+      - name: Configure Android SDK and accept licenses
         run: |
-          SDK_MANAGER="$(command -v sdkmanager || find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools" -name sdkmanager -type f 2>/dev/null | head -n 1 || true)"
-          if [ -n "$SDK_MANAGER" ]; then
-            yes | "$SDK_MANAGER" --licenses >/dev/null 2>&1 || true
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=${SDK_ROOT}" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=${SDK_ROOT}" >> "$GITHUB_ENV"
+          echo "Using Android SDK at: ${SDK_ROOT}"
+
+          SDK_MANAGER="$(command -v sdkmanager || find "${SDK_ROOT}/cmdline-tools" -name sdkmanager -type f 2>/dev/null | sort -V | tail -n 1 || true)"
+          if [ -z "$SDK_MANAGER" ]; then
+            echo "sdkmanager not found, installing latest command-line tools..."
+            mkdir -p "${SDK_ROOT}/cmdline-tools"
+            TMP_ZIP="/tmp/cmdline-tools.zip"
+            curl -fsSL "https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip" -o "$TMP_ZIP"
+            rm -rf "${SDK_ROOT}/cmdline-tools/latest" /tmp/cmdline-extract
+            mkdir -p /tmp/cmdline-extract
+            unzip -q "$TMP_ZIP" -d /tmp/cmdline-extract
+            mv /tmp/cmdline-extract/cmdline-tools "${SDK_ROOT}/cmdline-tools/latest"
+            rm -rf "$TMP_ZIP" /tmp/cmdline-extract
+            SDK_MANAGER="${SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
           fi
+
+          chmod +x "$SDK_MANAGER"
+          echo "Using sdkmanager at: ${SDK_MANAGER}"
+          { yes || true; } | "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" --licenses >/dev/null
+          "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platform-tools" "platforms;android-36" "build-tools;36.0.0" || true
+          "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platforms;android-36.1" || true
 
       - name: Restore debug keystore
         run: |
           if [ -f "debug.keystore.base64" ]; then
-            base64 -d debug.keystore.base64 > debug.keystore
+            tr -d '\r\n' < debug.keystore.base64 | base64 -d > debug.keystore
+            echo "Restored debug.keystore from debug.keystore.base64"
           elif [ ! -f "debug.keystore" ]; then
             keytool -genkeypair -v \
               -keystore debug.keystore \
@@ -66,14 +84,17 @@ jobs:
               -validity 10000 \
               -dname "CN=Android Debug,O=Android,C=US"
           fi
+          ls -lh debug.keystore
 
       - name: Set up Gradle 9.3.1
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '9.3.1'
 
       - name: Run unit tests
-        run: gradle :app:testDebugUnitTest --tests "com.example.ExampleUnitTest" --no-daemon
+        run: |
+          chmod +x gradlew || true
+          gradle :app:testDebugUnitTest --tests "com.example.ExampleUnitTest" --no-daemon
 
       - name: Build Debug APK
         run: gradle :app:assembleDebug --no-daemon
@@ -86,7 +107,7 @@ jobs:
           ls -lh release-artifacts/
 
       - name: Upload APK workflow artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: cosmo-game-store-debug-apk
           path: release-artifacts/*
@@ -126,3 +147,4 @@ jobs:
               --notes "$RELEASE_NOTES" \
               --latest
           fi
+          echo "Published release '${TAG}' -> ${DIRECT_URL}"
