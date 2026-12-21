@@ -60,13 +60,19 @@ jobs:
             mv /tmp/cmdline-extract/cmdline-tools "${SDK_ROOT}/cmdline-tools/latest"
             rm -rf "$TMP_ZIP" /tmp/cmdline-extract
             SDK_MANAGER="${SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
+            chmod +x "$SDK_MANAGER"
           fi
 
-          chmod +x "$SDK_MANAGER"
           echo "Using sdkmanager at: ${SDK_MANAGER}"
-          { yes || true; } | "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" --licenses >/dev/null
-          "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platform-tools" "platforms;android-36" "build-tools;36.0.0" || true
-          "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platforms;android-36.1" || true
+          if [ -w "${SDK_ROOT}" ]; then
+            { yes || true; } | "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" --licenses >/dev/null || true
+            "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platform-tools" "platforms;android-36" "build-tools;36.0.0" || true
+            "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platforms;android-36.1" || true
+          else
+            { yes || true; } | sudo env "JAVA_HOME=${JAVA_HOME}" "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" --licenses >/dev/null || true
+            sudo env "JAVA_HOME=${JAVA_HOME}" "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platform-tools" "platforms;android-36" "build-tools;36.0.0" || true
+            sudo env "JAVA_HOME=${JAVA_HOME}" "$SDK_MANAGER" --sdk_root="${SDK_ROOT}" "platforms;android-36.1" || true
+          fi
 
       - name: Restore debug keystore
         run: |
